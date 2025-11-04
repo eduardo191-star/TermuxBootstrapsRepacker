@@ -25,7 +25,7 @@ A comprehensive Python tool for parsing, analyzing, and modifying ELF (Executabl
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/elf_so_ce.git
+git clone https://github.com/Drustil/elf_so_ce.git
 cd elf_so_ce
 python3 setup.py install
 ```
