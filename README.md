@@ -1,4 +1,5 @@
 # ELF/.so Swiss Army Knife
+  AKA TermuxBootstrapsRepacker
 
 A comprehensive Python tool for parsing, analyzing, and modifying ELF (Executable and Linkable Format) binaries including shared libraries (.so files).
 
